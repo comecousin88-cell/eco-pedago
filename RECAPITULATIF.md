@@ -82,7 +82,6 @@ Aucun lien externe cassé.
 
 ## 2026-10-27
 
-2 résumé(s) officiel(s) repris, 0 non repris.
+1 résumé(s) officiel(s) repris, 0 non repris.
 
 - ✅ [La pratique de la dépense fiscale : étude de cas européens - Rapport d'information n° 80](https://eco-pedago.vercel.app/actu/2026-10-25-la-pratique-de-la-depense-fiscale-etude-de-cas-europeens-rapport-d-information/) ([source](https://www.senat.fr/notice-rapport/2026/r26-080-notice.html))
-- ✅ [En octobre 2026, la confiance des ménages se dégrade fortement](https://eco-pedago.vercel.app/actu/2026-10-27-en-octobre-2026-la-confiance-des-menages-se-degrade-fortement/) ([source](https://www.insee.fr/fr/statistiques/9098942))
