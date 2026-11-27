@@ -79,9 +79,3 @@ Aucun lien externe cassé.
 ## 2026-10-28
 
 - 🔀 Demande n° 11 fusionnée : Vote solennel de l'Assemblée nationale sur le budget de la Sécurité sociale pour 2027 (27 octobre 2026) : mise à jour à valider
-
-## 2026-10-27
-
-1 résumé(s) officiel(s) repris, 0 non repris.
-
-- ✅ [La pratique de la dépense fiscale : étude de cas européens - Rapport d'information n° 80](https://eco-pedago.vercel.app/actu/2026-10-25-la-pratique-de-la-depense-fiscale-etude-de-cas-europeens-rapport-d-information/) ([source](https://www.senat.fr/notice-rapport/2026/r26-080-notice.html))
