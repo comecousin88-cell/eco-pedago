@@ -9,7 +9,7 @@ Fichier écrit chaque jour par les tâches automatiques (`npm run resumes:offici
 
 ## Liens externes à corriger
 
-Vérifiés le 2026-11-28 : 136 liens externes.
+Vérifiés le 2026-11-10 : 136 liens externes.
 
 Aucun lien externe cassé.
 
@@ -73,9 +73,3 @@ Aucun lien externe cassé.
 - ➖ Chômage à 6,5 % dans la zone euro ([source](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30102026-bp)) : résumé publié en anglais : seul le titre traduit est affiché
 - ➖ PIB en hausse de 0,4 % dans la zone euro ([source](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30102026-ap)) : résumé publié en anglais : seul le titre traduit est affiché
 - 🔀 Demande n° 12 fusionnée : Insee : taux de chômage du 3e trimestre 2026 : date confirmée, 10 novembre 2026
-
-## 2026-10-29
-
-1 résumé(s) officiel(s) repris, 0 non repris.
-
-- ✅ [Monetary policy decisions](https://eco-pedago.vercel.app/actu/2026-10-29-monetary-policy-decisions/) ([source](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html))
