@@ -48,16 +48,3 @@ Aucun lien externe cassé.
 
 - ✅ [Avis n°2026 – 6 Loi de finances de fin de gestion 2026](https://eco-pedago.vercel.app/actu/2026-11-04-avis-n-2026-6-loi-de-finances-de-fin-de-gestion-2026/) ([source](https://www.hcfp.fr/liste-avis/avis-ndeg2026-6-loi-de-finances-de-fin-de-gestion-2026))
 - ➖ Inflation annuelle en hausse à 4,0 % dans la zone euro ([source](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-04112026-ap)) : résumé publié en anglais : seul le titre traduit est affiché
-
-## 2026-11-03
-
-- 🔀 Demande n° 13 fusionnée : Insee : première estimation de la croissance du 3e trimestre 2026 (30 octobre 2026) : mise à jour à valider
-
-## 2026-11-02
-
-0 résumé(s) officiel(s) repris, 4 non repris.
-
-- ➖ Statistiques relatives aux taux d’intérêt des banques de la zone euro : juillet 2026 ([source](https://www.banque-france.fr/fr/communiques-de-presse/statistiques-relatives-aux-taux-dinteret-des-banques-de-la-zone-euro-juillet-2026)) : version française du communiqué introuvable sur le site de la BCE : non repris
-- ➖ Vigilance orange sur la croissance ([source](https://www.insee.fr/fr/statistiques/9050757)) : pas de résumé reconnaissable sur la page
-- ➖ L’outil de suivi des salaires de la BCE s’est établi à 2,7 % au premier semestre 2027, indiquant une légère accélération de la croissance des salaires négociés ([source](https://www.banque-france.fr/fr/communiques-de-presse/loutil-de-suivi-des-salaires-de-la-bce-sest-etabli-27-au-premier-semestre-2027-indiquant-une-legere)) : version française du communiqué introuvable sur le site de la BCE : non repris
-- ➖ Statistiques relatives aux taux d’intérêt des banques de la zone euro : août 2026 ([source](https://www.banque-france.fr/fr/communiques-de-presse/statistiques-relatives-aux-taux-dinteret-des-banques-de-la-zone-euro-aout-2026)) : version française du communiqué introuvable sur le site de la BCE : non repris
