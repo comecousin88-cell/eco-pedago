@@ -22,10 +22,3 @@ Aucun lien externe cassé.
 ## 2026-11-18
 
 - 🔀 Demande n° 14 fusionnée : Vote solennel de l'Assemblée nationale sur l'ensemble du budget de l'État pour 2027 (17 novembre 2026) : mise à jour à valider
-
-## 2026-11-10
-
-2 résumé(s) officiel(s) repris, 0 non repris.
-
-- ✅ [Au troisième trimestre 2026, le taux de chômage s’établit à 8,2 %, en hausse de 0,4 point sur un an](https://eco-pedago.vercel.app/actu/2026-11-10-au-troisieme-trimestre-2026-le-taux-de-chomage-s-etablit-a-8-2-en-hausse-de-0-4/) ([source](https://www.insee.fr/fr/statistiques/9118603))
-- ✅ [Les trajectoires de croissance régionale au travers des crises depuis 2000](https://eco-pedago.vercel.app/actu/2026-11-10-les-trajectoires-de-croissance-regionale-au-travers-des-crises-depuis-2000/) ([source](https://www.insee.fr/fr/statistiques/9129350))
