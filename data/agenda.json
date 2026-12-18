@@ -517,7 +517,7 @@
       "categorie": "bce",
       "date": "2027-10-28",
       "precision": "jour",
-      "statut": "confirme",
+      "statut": "a_confirmer",
       "mise_a_jour": "automatique",
       "description": "Le Conseil des gouverneurs décide des taux directeurs.",
       "donnees": [
@@ -532,7 +532,8 @@
         "nom": "BCE, calendrier des réunions du Conseil des gouverneurs",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.fr.html"
       },
-      "consulte_le": "2026-10-21"
+      "consulte_le": "2026-10-21",
+      "note": "N'apparaît plus au calendrier de la BCE : à vérifier."
     },
     {
       "id": "bce-2027-12-16",
