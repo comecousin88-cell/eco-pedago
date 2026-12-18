@@ -2,6 +2,13 @@
   "description": "Journal de la fusion automatique des demandes de mise à jour créées par les tâches automatiques : fusionnées si tous les contrôles passent, sinon laissées ouvertes avec leurs raisons. Écrit par scripts/fusion-auto.ts.",
   "entrees": [
     {
+      "date": "2026-12-18T21:50:55.028Z",
+      "numero": 16,
+      "titre": "BCE : la réunion du 28 octobre 2027 n'apparaît plus au calendrier",
+      "branche": "veille/bce-retrait-2027-10-28",
+      "statut": "fusionnee"
+    },
+    {
       "date": "2026-11-28T01:20:40.738Z",
       "numero": 15,
       "titre": "Revue de la note de la France par S&P Global (27 novembre 2026) : mise à jour à valider",

@@ -9,11 +9,15 @@ Fichier écrit chaque jour par les tâches automatiques (`npm run resumes:offici
 
 ## Liens externes à corriger
 
-Vérifiés le 2026-11-10 : 136 liens externes.
+Vérifiés le 2026-12-18 : 136 liens externes.
 
-Aucun lien externe cassé.
+- ❌ https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes-1/cotisations-au-regime-agirc-arrco-en-2026.html : page introuvable (HTTP 404), sur la page [modules/fiche-de-paie/](https://eco-pedago.vercel.app/modules/fiche-de-paie/)
 
-12 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
+14 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
+
+## 2026-12-18
+
+- 🔀 Demande n° 16 fusionnée : BCE : la réunion du 28 octobre 2027 n'apparaît plus au calendrier
 
 ## 2026-11-28
 
