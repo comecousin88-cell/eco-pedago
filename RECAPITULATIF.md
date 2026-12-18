@@ -18,7 +18,3 @@ Aucun lien externe cassé.
 ## 2026-11-28
 
 - 🔀 Demande n° 15 fusionnée : Revue de la note de la France par S&P Global (27 novembre 2026) : mise à jour à valider
-
-## 2026-11-18
-
-- 🔀 Demande n° 14 fusionnée : Vote solennel de l'Assemblée nationale sur l'ensemble du budget de l'État pour 2027 (17 novembre 2026) : mise à jour à valider
