@@ -18,7 +18,3 @@ Aucun lien externe cassé.
 ## 2026-12-18
 
 - 🔀 Demande n° 16 fusionnée : BCE : la réunion du 28 octobre 2027 n'apparaît plus au calendrier
-
-## 2026-11-28
-
-- 🔀 Demande n° 15 fusionnée : Revue de la note de la France par S&P Global (27 novembre 2026) : mise à jour à valider
