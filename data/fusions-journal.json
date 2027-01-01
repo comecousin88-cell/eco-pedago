@@ -2,6 +2,20 @@
   "description": "Journal de la fusion automatique des demandes de mise à jour créées par les tâches automatiques : fusionnées si tous les contrôles passent, sinon laissées ouvertes avec leurs raisons. Écrit par scripts/fusion-auto.ts.",
   "entrees": [
     {
+      "date": "2027-01-01T23:29:59.061Z",
+      "numero": 18,
+      "titre": "Calendrier 2027 des agences de notation (dont la prochaine revue de Fitch) (décembre 2026) : mise à jour à valider",
+      "branche": "veille/echeance-agences-calendrier-2027",
+      "statut": "fusionnee"
+    },
+    {
+      "date": "2027-01-01T23:29:59.061Z",
+      "numero": 17,
+      "titre": "Fin du délai d'examen du projet de loi de finances pour 2027 (décembre 2026) : mise à jour à valider",
+      "branche": "veille/echeance-plf-2027-delai",
+      "statut": "fusionnee"
+    },
+    {
       "date": "2026-12-18T21:50:55.028Z",
       "numero": 16,
       "titre": "BCE : la réunion du 28 octobre 2027 n'apparaît plus au calendrier",

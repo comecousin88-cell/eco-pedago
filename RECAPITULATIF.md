@@ -9,11 +9,17 @@ Fichier écrit chaque jour par les tâches automatiques (`npm run resumes:offici
 
 ## Liens externes à corriger
 
-Vérifiés le 2026-11-10 : 136 liens externes.
+Vérifiés le 2027-01-01 : 137 liens externes.
 
-Aucun lien externe cassé.
+- ❌ https://www.cor-retraites.fr/rapports-annuels-du-cor : page introuvable (HTTP 404), sur la page [actu/](https://eco-pedago.vercel.app/actu/)
+- ❌ https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes-1/cotisations-au-regime-agirc-arrco-en-2026.html : page introuvable (HTTP 404), sur la page [modules/fiche-de-paie/](https://eco-pedago.vercel.app/modules/fiche-de-paie/)
 
-12 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
+19 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
+
+## 2027-01-01
+
+- 🔀 Demande n° 18 fusionnée : Calendrier 2027 des agences de notation (dont la prochaine revue de Fitch) (décembre 2026) : mise à jour à valider
+- 🔀 Demande n° 17 fusionnée : Fin du délai d'examen du projet de loi de finances pour 2027 (décembre 2026) : mise à jour à valider
 
 ## 2026-12-18
 
