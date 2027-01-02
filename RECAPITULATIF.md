@@ -9,12 +9,11 @@ Fichier écrit chaque jour par les tâches automatiques (`npm run resumes:offici
 
 ## Liens externes à corriger
 
-Vérifiés le 2027-01-01 : 137 liens externes.
+Vérifiés le 2026-11-10 : 136 liens externes.
 
-- ❌ https://www.cor-retraites.fr/rapports-annuels-du-cor : page introuvable (HTTP 404), sur la page [actu/](https://eco-pedago.vercel.app/actu/)
-- ❌ https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes-1/cotisations-au-regime-agirc-arrco-en-2026.html : page introuvable (HTTP 404), sur la page [modules/fiche-de-paie/](https://eco-pedago.vercel.app/modules/fiche-de-paie/)
+Aucun lien externe cassé.
 
-19 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
+12 lien(s) refusent les robots ou n'ont pas répondu : à ouvrir dans un navigateur.
 
 ## 2027-01-01
 
